@@ -22,12 +22,11 @@ export type backButtonProp = {
 };
 
 export type expenseHeaderIconProps = {
-  style?: StyleProp<any>;
+  style?: StyleProp<ViewStyle | any>;
   headerText: string;
   amouont: number;
   imageSource: string;
 };
-
 
 export type loggerCardProps = {
   style?: StyleProp<any>;

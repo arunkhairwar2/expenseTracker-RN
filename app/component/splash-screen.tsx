@@ -7,7 +7,7 @@ function SplashScreen() {
 
   useEffect(() => {
     setTimeout(() => {
-      router.push("/component/home-Screen/home-screen-parent");
+      router.push("/component/lock-screen");
     }, 2000);
   }, []);
 

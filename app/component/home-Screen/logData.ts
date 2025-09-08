@@ -1,4 +1,4 @@
-const logs = [
+const temp_TransactionLogs: any = [
   { id: 1, amount: 15000, logText: "Salary", logType: "income", style: {} },
   { id: 2, amount: 2000, logText: "Groceries", logType: "expense", style: {} },
   { id: 3, amount: 500, logText: "Transport", logType: "expense", style: {} },
@@ -21,6 +21,9 @@ const logs = [
     logType: "expense",
     style: {},
   },
+  { id: 11, amount: 15000, logText: "Salary", logType: "income", style: {} },
+  { id: 12, amount: 2000, logText: "Groceries", logType: "expense", style: {} },
+  { id: 13, amount: 500, logText: "Transport", logType: "expense", style: {} },
 ];
 
-export default logs;
+export default temp_TransactionLogs;
